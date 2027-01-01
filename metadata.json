@@ -1,0 +1,6 @@
+{
+  "name": "Campus Play — Marvel Auction",
+  "description": "Build your team. Bid for legends. Claim the championship. A real-time multiplayer Marvel movie-character auction platform with persistent independent rooms and 3D character cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+{
+  "summary":  "Actionable production runbook covering SESSION_SECRET setup, Cloud SQL backup/PITR/restore drill, external /api/health monitoring, Cloud Run rollback, and physical device QA checklist.",
+  "updatedAt":  "2026-12-29T13:12:49.895559117Z",
+  "userFacing":  true
+}
